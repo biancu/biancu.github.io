@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://biancu.github.io/sitemap.xml
+Sitemap: https://biancu.github.io/sitemap1.xml
